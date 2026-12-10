@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Solve The Case - Murder At Midnight</title>
+</head>
+<body bgcolor="white" text="black"
+
+    <center>
+        <h1>⚖️ SOLVE THE CASE</h1>
+        <p>Who do you think is the killer? Give your answer.</p>
+        <hr width="80%">
+    </center>
+
+    <form action="result.html" method="get">
+        <table border="1" cellpadding="15" cellspacing="0" align="center" bgcolor="white" width="80%">
+            <tr>
+                <td><font color="black"><b>Your Name:</b></font></td>
+                <td><input type="text" name="detective_name" placeholder="Enter Your Name" required size="30"></td>
+            </tr>
+            <tr>
+                <td><font color="black"><b>Your Age:</b></font></td>
+                <td><input type="number" name="age" placeholder="Enter Age" size="30"></td>
+            </tr>
+            <tr>
+                <td><font color="black"><b>Who is the Killer?</b></font></td>
+                <td>
+                    <font color="black">
+                    <input type="radio" name="killer" value="Amit" required> Amit - Son<br>
+                    <input type="radio" name="killer" value="Priya"> Priya - Wife<br>
+                    <input type="radio" name="killer" value="Ramesh"> Ramesh - Servant<br>
+                    <input type="radio" name="killer" value="Vikram"> Vikram - Business Partner
+                    </font>
+                </td>
+            </tr>
+            <tr>
+                <td><font color="black"><b>What is the main clue?</b></font></td>
+                <td>
+                    <font color="black">
+                    <input type="checkbox" name="clue1" value="Footprint"> Muddy Footprint Size 10<br>
+                    <input type="checkbox" name="clue2" value="Glass"> Broken Glass<br>
+                    <input type="checkbox" name="clue3" value="Phone"> Phone Call 11:05 PM<br>
+                    <input type="checkbox" name="clue4" value="CCTV"> CCTV Stopped
+                    </font>
+                </td>
+            </tr>
+            <tr>
+                <td><font color="black"><b>When did murder happen?</b></font></td>
+                <td>
+                    <select name="time">
+                        <option>11:00 PM - 11:30 PM</option>
+                        <option>10:30 PM - 11:00 PM</option>
+                        <option>11:30 PM - 12:00 AM</option>
+                    </select>
+                </td>
+            </tr>
+            <tr>
+                <td><font color="black"><b>Why do you think he/she did it?</b><br>Write your reason:</font></td>
+                <td><textarea name="reason" rows="5" cols="35" placeholder="Example: Because his footprint was found near window..."></textarea></td>
+            </tr>
+            <tr>
+                <td colspan="2" align="center">
+                    <input type="submit" value="🔍 SUBMIT MY ANSWER">
+                    <input type="reset" value="Clear">
+                </td>
+            </tr>
+        </table>
+    </form>
+
+    <center>
+        <br>
+        <p><b>Hint:</b> Think about Footprint Size 10 + Open Window + Vikram's lie.</p>
+        <br>
+        <a href="index.html">Home</a> |
+        <a href="crime.html">Crime Scene</a> |
+        <a href="suspects.html">Suspects</a> |
+        <a href="clues.html">Clues</a> |
+        <a href="interviews.html">Interviews</a>
+    </center>
+
+</body>
+</html>
